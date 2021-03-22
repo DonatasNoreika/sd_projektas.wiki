@@ -19,3 +19,23 @@ Welcome to the sd_projektas wiki!
 **4 paskaita**
 
 [Projektų kūrimas, modulių importavimas](https://github.com/DonatasNoreika/python1lygis/wiki/Projekto-k%C5%ABrimas,-moduli%C5%B3-import) (1)
+
+
+* [NumPy arrays](https://github.com/robotautas/kursas/blob/master/NumPy/numpy.ipynb)
+* [Užduotys](https://github.com/robotautas/kursas/blob/master/NumPy/Uzduotys.ipynb)
+* [Atsakymai](https://github.com/robotautas/kursas/blob/master/NumPy/Atsakymai.ipynb)
+
+* [Pandas I](https://github.com/robotautas/kursas/blob/master/Pandas/Pandas%201.ipynb)
+* [Užduotys I](https://github.com/robotautas/kursas/blob/master/Pandas/pandas_uzduotys1.ipynb)
+* [Atsakymai I](https://github.com/robotautas/kursas/blob/master/Pandas/pandas_atsakymai1.ipynb)
+* [Pandas II](https://github.com/robotautas/kursas/blob/master/Pandas/Pandas_2.ipynb)
+* [Užduotys II](https://github.com/robotautas/kursas/blob/master/Pandas/Pandas_uzduotys2.ipynb)
+* [Atsakymai II](https://github.com/robotautas/kursas/blob/master/Pandas/Pandas_atsakymai_2.ipynb)
+* [Pandas III](https://github.com/robotautas/kursas/blob/master/Pandas/Pandas_3.ipynb)
+* [Užduotys III](https://github.com/robotautas/kursas/blob/master/Pandas/Pandas_uzduotys3.ipynb)
+* [Atsakymai III](https://github.com/robotautas/kursas/blob/master/Pandas/Pandas_atsakymai3.ipynb)
+
+**Seaborn**
+* [Seaborn](https://github.com/robotautas/kursas/blob/master/Seaborn/Seaborn.ipynb)
+* [Užduotys](https://github.com/robotautas/kursas/blob/master/Seaborn/seaborn_uzduotys.ipynb)
+* [Atsakymai](https://github.com/robotautas/kursas/blob/master/Seaborn/seaborn_atsakymai.ipynb)
