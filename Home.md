@@ -50,3 +50,19 @@ Welcome to the sd_projektas wiki!
 * [RegEx Python'e](https://github.com/robotautas/kursas/wiki/Regex-II)
 [Užduotys](https://github.com/robotautas/kursas/wiki/Regex-II-u%C5%BEduotys)
 [Atsakymai](https://github.com/robotautas/kursas/wiki/Regex-II-atsakymai)
+
+**6 paskaita**
+
+* [Requests](https://github.com/robotautas/kursas/wiki/Requests)
+[Užduotys](https://github.com/robotautas/kursas/wiki/Requests-u%C5%BEduotys)
+[Atsakymai](https://github.com/robotautas/kursas/wiki/Requests-atsakymai)
+* [JSON](https://github.com/robotautas/kursas/wiki/JSON)
+[Užduotys](https://github.com/robotautas/kursas/wiki/JSON-U%C5%BEduotys)
+[Atsakymai](https://github.com/robotautas/kursas/wiki/JSON-Atsakymai)
+* [API's naudojimas](https://github.com/robotautas/kursas/wiki/API's)
+[Užduotys](https://github.com/robotautas/kursas/wiki/API's-u%C5%BEduotys)
+[Atsakymai](https://github.com/robotautas/kursas/wiki/API's-atsakymai)
+
+* [BS](https://github.com/robotautas/kursas/wiki/Beautiful-Soup)
+[Užduotys](https://github.com/robotautas/kursas/wiki/Beautiful-Soup-U%C5%BEduotys)
+[Atsakymai](https://github.com/robotautas/kursas/wiki/Beautiful-Soup-Atsakymai)
