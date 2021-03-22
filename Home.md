@@ -9,3 +9,11 @@ Welcome to the sd_projektas wiki!
 [Masyvai, ciklai](https://github.com/DonatasNoreika/python1lygis/wiki/Masyvai,-ciklai)
 
 [Boolean, data, laikas, išimtys](https://github.com/DonatasNoreika/python1lygis/wiki/Boolean,-data,-laikas,-i%C5%A1imtys)
+
+**3 paskaita**
+
+[Funkcijos](https://github.com/DonatasNoreika/python1lygis/wiki/Funkcijos)
+
+[Darbas su katalogais ir failais](https://github.com/DonatasNoreika/python1lygis/wiki/Darbas-su-katalogais-ir-failais)
+
+**4 paskaita**
