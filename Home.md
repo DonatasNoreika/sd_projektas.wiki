@@ -74,3 +74,8 @@ Welcome to the sd_projektas wiki!
 [Atsakymai](https://github.com/robotautas/kursas/wiki/Beautiful-Soup-Atsakymai)
 
 * [Web Scraping pavyzdžiai](https://github.com/DonatasNoreika/Python-pamokos/wiki/Web-Scraping)
+
+
+**9 paskaita**
+[UNIT testai](https://github.com/DonatasNoreika/python1lygis/wiki/UNIT-test%C5%B3-k%C5%ABrimas)
+
