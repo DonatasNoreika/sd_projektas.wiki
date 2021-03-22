@@ -45,7 +45,6 @@ Welcome to the sd_projektas wiki!
 
 [Duomenų analizė, vizualizacija (matplotlib)](https://github.com/DonatasNoreika/python1lygis/blob/master/pandas/Duomen%C5%B3_analiz%C4%97_vizualizacija.ipynb)
 
-**Seaborn**
 * [Seaborn](https://github.com/robotautas/kursas/blob/master/Seaborn/Seaborn.ipynb)
 [Užduotys](https://github.com/robotautas/kursas/blob/master/Seaborn/seaborn_uzduotys.ipynb)
 [Atsakymai](https://github.com/robotautas/kursas/blob/master/Seaborn/seaborn_atsakymai.ipynb)
