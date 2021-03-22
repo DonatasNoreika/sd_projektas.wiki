@@ -77,5 +77,5 @@ Welcome to the sd_projektas wiki!
 
 
 **9 paskaita**
-[UNIT testai](https://github.com/DonatasNoreika/python1lygis/wiki/UNIT-test%C5%B3-k%C5%ABrimas)
-
+* [UNIT testai](https://github.com/DonatasNoreika/python1lygis/wiki/UNIT-test%C5%B3-k%C5%ABrimas)
+* [PEP8](https://github.com/DonatasNoreika/Python-pamokos/blob/master/pep8.ipynb)
