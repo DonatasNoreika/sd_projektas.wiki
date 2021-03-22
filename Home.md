@@ -12,7 +12,6 @@ Welcome to the sd_projektas wiki!
 * [Darbas su katalogais ir failais](https://github.com/DonatasNoreika/python1lygis/wiki/Darbas-su-katalogais-ir-failais) (1)
 
 **4 paskaita**
-
 * [Projektų kūrimas, modulių importavimas](https://github.com/DonatasNoreika/python1lygis/wiki/Projekto-k%C5%ABrimas,-moduli%C5%B3-import) (1)
 * [Virtualios aplinkos](https://github.com/DonatasNoreika/python1lygis/wiki/Virtualios-aplinkos,-paleid%C5%BEiamieji-failai) (3)
 * [Triukai su sąrašais](https://github.com/DonatasNoreika/python1lygis/wiki/Triukai-su-s%C4%85ra%C5%A1ais) (1)
@@ -21,7 +20,6 @@ Welcome to the sd_projektas wiki!
 * [NumPy arrays](https://github.com/robotautas/kursas/blob/master/NumPy/numpy.ipynb) 
 [Užduotys](https://github.com/robotautas/kursas/blob/master/NumPy/Uzduotys.ipynb)
 [Atsakymai](https://github.com/robotautas/kursas/blob/master/NumPy/Atsakymai.ipynb)
-
 * [Pandas I](https://github.com/robotautas/kursas/blob/master/Pandas/Pandas%201.ipynb)
 [Užduotys I](https://github.com/robotautas/kursas/blob/master/Pandas/pandas_uzduotys1.ipynb)
 [Atsakymai I](https://github.com/robotautas/kursas/blob/master/Pandas/pandas_atsakymai1.ipynb)
