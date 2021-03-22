@@ -31,6 +31,9 @@ Welcome to the sd_projektas wiki!
 * [Pandas I](https://github.com/robotautas/kursas/blob/master/Pandas/Pandas%201.ipynb)
 [Užduotys I](https://github.com/robotautas/kursas/blob/master/Pandas/pandas_uzduotys1.ipynb)
 [Atsakymai I](https://github.com/robotautas/kursas/blob/master/Pandas/pandas_atsakymai1.ipynb)
+
+**6 paskaita**
+
 * [Pandas II](https://github.com/robotautas/kursas/blob/master/Pandas/Pandas_2.ipynb)
 [Užduotys II](https://github.com/robotautas/kursas/blob/master/Pandas/Pandas_uzduotys2.ipynb)
 [Atsakymai II](https://github.com/robotautas/kursas/blob/master/Pandas/Pandas_atsakymai_2.ipynb)
@@ -38,6 +41,7 @@ Welcome to the sd_projektas wiki!
 [Užduotys III](https://github.com/robotautas/kursas/blob/master/Pandas/Pandas_uzduotys3.ipynb)
 [Atsakymai III](https://github.com/robotautas/kursas/blob/master/Pandas/Pandas_atsakymai3.ipynb)
 
+**7 paskaita**
 
 [Duomenų analizė, vizualizacija (matplotlib)](https://github.com/DonatasNoreika/python1lygis/blob/master/pandas/Duomen%C5%B3_analiz%C4%97_vizualizacija.ipynb)
 
@@ -54,7 +58,7 @@ Welcome to the sd_projektas wiki!
 [Užduotys](https://github.com/robotautas/kursas/wiki/Regex-II-u%C5%BEduotys)
 [Atsakymai](https://github.com/robotautas/kursas/wiki/Regex-II-atsakymai)
 
-**6 paskaita**
+**8 paskaita**
 
 * [Requests](https://github.com/robotautas/kursas/wiki/Requests)
 [Užduotys](https://github.com/robotautas/kursas/wiki/Requests-u%C5%BEduotys)
