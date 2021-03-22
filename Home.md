@@ -82,7 +82,11 @@ Welcome to the sd_projektas wiki!
 * [Versijų valdymo sistemos (GIT)](https://github.com/DonatasNoreika/python1lygis/wiki/Versij%C5%B3-valdymo-sistemos-(GIT)) (1)
 
 
-** 10 paskaita **
-[Duomenų bazės 1](https://github.com/DonatasNoreika/python1lygis/wiki/Duomen%C5%B3-baz%C4%97s)
-[Duomenų bazės 2 - SQLAlchemy ORM](https://github.com/DonatasNoreika/python1lygis/wiki/Duomen%C5%B3-baz%C4%97s-2)
+**10 paskaita**
+* [Duomenų bazės 1](https://github.com/DonatasNoreika/python1lygis/wiki/Duomen%C5%B3-baz%C4%97s)
+* [Duomenų bazės 2 - SQLAlchemy ORM](https://github.com/DonatasNoreika/python1lygis/wiki/Duomen%C5%B3-baz%C4%97s-2)
+* [Virtualios aplinkos, paleidžiamieji failai](https://github.com/DonatasNoreika/python1lygis/wiki/Virtualios-aplinkos,-paleid%C5%BEiamieji-failai)
+
+* [Objektinis programavimas (I dalis)](https://github.com/DonatasNoreika/python1lygis/wiki/Objektinis-programavimas-(I-dalis),-klas%C4%97s)
+* [Objektinis programavimas (II dalis)](https://github.com/DonatasNoreika/python1lygis/wiki/Objektinis-programavimas-(II-dalis),-paveld%C4%97jimas)
 
