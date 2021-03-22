@@ -66,3 +66,5 @@ Welcome to the sd_projektas wiki!
 * [BS](https://github.com/robotautas/kursas/wiki/Beautiful-Soup)
 [Užduotys](https://github.com/robotautas/kursas/wiki/Beautiful-Soup-U%C5%BEduotys)
 [Atsakymai](https://github.com/robotautas/kursas/wiki/Beautiful-Soup-Atsakymai)
+
+[Web Scraping pavyzdys]([Atsakymai](https://github.com/robotautas/kursas/wiki/Beautiful-Soup-Atsakymai))
