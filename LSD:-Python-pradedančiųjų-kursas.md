@@ -1,18 +1,18 @@
 **1 paskaita**
-* [Kintamieji, if sąlyga](https://github.com/DonatasNoreika/python1lygis/wiki/Kintamieji,-if-s%C4%85lyga) (1)
+* [Kintamieji, if sąlyga](https://github.com/DonatasNoreika/python1lygis/wiki/Kintamieji,-if-s%C4%85lyga)
 
 **2 paskaita**
-* [Masyvai, ciklai](https://github.com/DonatasNoreika/python1lygis/wiki/Masyvai,-ciklai) (1)
-* [Boolean, data, laikas, išimtys](https://github.com/DonatasNoreika/python1lygis/wiki/Boolean,-data,-laikas,-i%C5%A1imtys) (1)
+* [Masyvai, ciklai](https://github.com/DonatasNoreika/python1lygis/wiki/Masyvai,-ciklai)
+* [Boolean, data, laikas, išimtys](https://github.com/DonatasNoreika/python1lygis/wiki/Boolean,-data,-laikas,-i%C5%A1imtys)
 
 **3 paskaita**
-* [Funkcijos](https://github.com/DonatasNoreika/python1lygis/wiki/Funkcijos) (1)
-* [Darbas su katalogais ir failais](https://github.com/DonatasNoreika/python1lygis/wiki/Darbas-su-katalogais-ir-failais) (1)
+* [Funkcijos](https://github.com/DonatasNoreika/python1lygis/wiki/Funkcijos)
+* [Darbas su katalogais ir failais](https://github.com/DonatasNoreika/python1lygis/wiki/Darbas-su-katalogais-ir-failais)
 
 **4 paskaita**
 * [Projektų kūrimas, modulių importavimas](https://github.com/DonatasNoreika/python1lygis/wiki/Projekto-k%C5%ABrimas,-moduli%C5%B3-import) (1)
-* [Virtualios aplinkos](https://github.com/DonatasNoreika/python1lygis/wiki/Virtualios-aplinkos,-paleid%C5%BEiamieji-failai) (3)
-* [Triukai su sąrašais](https://github.com/DonatasNoreika/python1lygis/wiki/Triukai-su-s%C4%85ra%C5%A1ais) (1)
+* [Virtualios aplinkos](https://github.com/DonatasNoreika/python1lygis/wiki/Virtualios-aplinkos,-paleid%C5%BEiamieji-failai)
+* [Triukai su sąrašais](https://github.com/DonatasNoreika/python1lygis/wiki/Triukai-su-s%C4%85ra%C5%A1ais)
 
 **5 paskaita**
 * [NumPy arrays](https://github.com/robotautas/kursas/blob/master/NumPy/numpy.ipynb) 
@@ -59,9 +59,9 @@
 
 
 **9 paskaita**
-* [UNIT testai](https://github.com/DonatasNoreika/python1lygis/wiki/UNIT-test%C5%B3-k%C5%ABrimas) (1)
+* [UNIT testai](https://github.com/DonatasNoreika/python1lygis/wiki/UNIT-test%C5%B3-k%C5%ABrimas)
 * [PEP8](https://github.com/DonatasNoreika/Python-pamokos/blob/master/pep8.ipynb)
-* [Versijų valdymo sistemos (GIT)](https://github.com/DonatasNoreika/python1lygis/wiki/Versij%C5%B3-valdymo-sistemos-(GIT)) (1)
+* [Versijų valdymo sistemos (GIT)](https://github.com/DonatasNoreika/python1lygis/wiki/Versij%C5%B3-valdymo-sistemos-(GIT))
 
 **10 paskaita**
 * [Duomenų bazės 1](https://github.com/DonatasNoreika/python1lygis/wiki/Duomen%C5%B3-baz%C4%97s)
